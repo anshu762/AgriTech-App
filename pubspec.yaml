@@ -1,0 +1,57 @@
+name: AgriTech
+description: A new Flutter project.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core UI and responsive design
+  sizer: ^2.0.15
+  flutter_svg: ^2.0.9
+  google_fonts: ^6.1.0
+  shared_preferences: ^2.2.3
+  web: ^1.1.1
+
+  # Firebase - All compatible versions
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+  # firebase_storage: ^12.3.4  # UPDATED to work with firebase_core 3.x
+  
+  # Connectivity packages
+  connectivity_plus: ^6.1.4
+  share_plus: ^7.2.2
+  http: ^1.2.0  
+  path: ^1.8.3
+  mime: ^1.0.4
+  
+  # Feature dependencies
+  cached_network_image: ^3.3.1
+  dio: ^5.4.0
+  fluttertoast: ^8.2.4
+  fl_chart: ^0.65.0
+  camera: ^0.10.5+5
+  image_picker: ^1.0.4
+  permission_handler: ^11.1.0
+  flutter_slidable: ^4.0.3
+  
+  # Localization
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/images/

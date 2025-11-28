@@ -1,0 +1,110 @@
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+android {
+    namespace = "com.agritech_ai.app"
+    compileSdk = 36
+    ndkVersion = "26.1.10909125"
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+
+    kotlinOptions {
+        jvmTarget = "11"
+    }
+
+    defaultConfig {
+        applicationId = "com.agritech_ai.app"
+        minSdk = 24  // ✅ UPDATED: Explicit minimum SDK
+        targetSdk = 36
+        versionCode = 1
+        versionName = "1.0.0"
+        multiDexEnabled = true  // ✅ ADDED: For Firebase
+    }
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.debug
+            minifyEnabled = false
+            shrinkResources = false
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    implementation 'com.google.android.material:material:1.12.0'
+    implementation 'androidx.multidex:multidex:2.0.1'  // ✅ UNCOMMENTED: For Firebase
+}
+
+// At the very bottom of the file
+apply plugin: 'com.google.gms.google-services'
+
+
+
+
+
+
+
+
+// plugins {
+//     id "com.android.application"
+//     id "org.jetbrains.kotlin.android"
+//     id "dev.flutter.flutter-gradle-plugin"
+// }
+
+// android {
+//     namespace = "com.agritech_ai.app"
+//     compileSdk = 36
+//     ndkVersion = "26.1.10909125"  // ← CHANGED
+
+//     compileOptions {
+//         sourceCompatibility = JavaVersion.VERSION_11
+//         targetCompatibility = JavaVersion.VERSION_11
+//     }
+
+//     kotlinOptions {
+//         jvmTarget = "11"
+//     }
+
+//     defaultConfig {
+//         applicationId = "com.agritech_ai.app"
+//         minSdk = 24  // Explicit minimum SDK (Android 7.0+)
+//         targetSdk = 36
+//         versionCode = 1
+//         versionName = "1.0.0"
+//         // applicationId = "com.agritech_ai.app"
+//         // minSdkVersion = flutter.minSdkVersion
+//         // targetSdk = 36
+//         // versionCode = 1
+//         // versionName = "1.0.0"
+//     }
+
+//     buildTypes {
+//         release {
+//             signingConfig = signingConfigs.debug
+//             minifyEnabled = false
+//             shrinkResources = false
+//         }
+//     }
+// }
+
+// flutter {
+//     source = "../.."
+// }
+
+// dependencies {
+//     // implementation "androidx.multidex:multidex:2.0.1"
+//     implementation 'com.google.android.material:material:1.12.0'
+// }
+
+// // At the very bottom of the file
+// apply plugin: 'com.google.gms.google-services'

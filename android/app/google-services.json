@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "860741475909",
+    "project_id": "medpal-c2137",
+    "storage_bucket": "medpal-c2137.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860741475909:android:330949eea590b3f7cf0d2c",
+        "android_client_info": {
+          "package_name": "com.agritech_ai.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdjDDoujUHPhvQethuCM-uOcJB53IIoa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
